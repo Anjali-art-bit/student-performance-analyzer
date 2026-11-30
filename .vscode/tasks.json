@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start website (Docker)",
+      "type": "shell",
+      "command": "docker compose up --build -d",
+      "problemMatcher": []
+    },
+    {
+      "label": "View service logs",
+      "type": "shell",
+      "command": "docker compose logs -f",
+      "problemMatcher": []
+    },
+    {
+      "label": "Stop website",
+      "type": "shell",
+      "command": "docker compose down",
+      "problemMatcher": []
+    },
+    {
+      "label": "Integration tests",
+      "type": "shell",
+      "command": "python scripts/smoke_test.py",
+      "problemMatcher": []
+    }
+  ]
+}

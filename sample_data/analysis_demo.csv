@@ -1,0 +1,19 @@
+student_id,subject,marks,max_marks,class,attendance_pct,term
+S001,Mathematics,82,100,Class 10-A,94,Term 1
+S001,Science,76,100,Class 10-A,94,Term 1
+S001,English,88,100,Class 10-A,94,Term 1
+S002,Mathematics,68,100,Class 10-A,88,Term 1
+S002,Science,81,100,Class 10-A,88,Term 1
+S002,English,73,100,Class 10-A,88,Term 1
+S003,Mathematics,91,100,Class 10-B,97,Term 1
+S003,Science,85,100,Class 10-B,97,Term 1
+S003,English,79,100,Class 10-B,97,Term 1
+S004,Mathematics,74,100,Class 10-B,82,Term 1
+S004,Science,69,100,Class 10-B,82,Term 1
+S004,English,83,100,Class 10-B,82,Term 1
+S005,Mathematics,86,100,Class 10-A,91,Term 1
+S005,Science,92,100,Class 10-A,91,Term 1
+S005,English,78,100,Class 10-A,91,Term 1
+S006,Mathematics,59,100,Class 10-B,76,Term 1
+S006,Science,72,100,Class 10-B,76,Term 1
+S006,English,66,100,Class 10-B,76,Term 1

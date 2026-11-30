@@ -1,0 +1,3 @@
+student_id,subject_id,term,assessment_type,marks,max_marks,assessment_date
+1,1,Term 3,Assignment,42,50,2026-10-25
+2,1,Term 3,Assignment,37,50,2026-10-25
